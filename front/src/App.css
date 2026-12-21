@@ -1,0 +1,23 @@
+
+.sidebar {
+  width: 280px;
+  min-height: 100vh;
+  background-color: #31307A;
+  color: white;
+}
+
+.sidebar .nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  text-align: left;
+  gap: 10px;
+  background-color: #31307A;
+  color: white;
+}
+
+.sidebar .nav-link svg {
+  flex-shrink: 0;
+
+}
